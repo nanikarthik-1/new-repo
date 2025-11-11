@@ -19,3 +19,7 @@ axb=c
 #
 
 a/b=c
+
+#Merge example
+
+This is Merge
