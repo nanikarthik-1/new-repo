@@ -1,6 +1,6 @@
 
 
-This is test change
+This is test chang
 #!/bin/bash
 #
 
@@ -21,9 +21,5 @@ axb=c
 #
 
 a/b=c
-
-#Rebase Example
-
-This is to demonstrate merge
 
 
